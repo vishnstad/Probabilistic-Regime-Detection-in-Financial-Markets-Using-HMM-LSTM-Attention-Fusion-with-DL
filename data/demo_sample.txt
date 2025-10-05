@@ -1,0 +1,78 @@
+FOREX NEWS SAMPLE - 2025-10-05
+=====================================
+
+Total sample items: 8
+
+Item 1:
+Currency: EURUSD
+Timestamp: 2025-10-05 09:16:00
+Title: European Central Bank maintains dovish stance amid inflation concerns...
+Source: Reuters
+Sentiment Score: -0.15
+Sentiment Label: Somewhat-Bearish
+---
+
+Item 2:
+Currency: EURUSD
+Timestamp: 2025-10-05 08:45:00
+Title: EUR/USD shows resilience as ECB policy meeting approaches...
+Source: Bloomberg
+Sentiment Score: 0.25
+Sentiment Label: Somewhat-Bullish
+---
+
+Item 3:
+Currency: GBPUSD
+Timestamp: 2025-10-05 07:30:00
+Title: Bank of England hints at potential rate cuts in coming months...
+Source: Financial Times
+Sentiment Score: -0.35
+Sentiment Label: Bearish
+---
+
+Item 4:
+Currency: GBPUSD
+Timestamp: 2025-10-05 06:15:00
+Title: UK inflation data shows unexpected uptick, supporting GBP...
+Source: MarketWatch
+Sentiment Score: 0.45
+Sentiment Label: Bullish
+---
+
+Item 5:
+Currency: USDJPY
+Timestamp: 2025-10-05 05:20:00
+Title: Bank of Japan maintains ultra-loose monetary policy stance...
+Source: Nikkei
+Sentiment Score: 0.05
+Sentiment Label: Neutral
+---
+
+Item 6:
+Currency: USDJPY
+Timestamp: 2025-10-05 04:10:00
+Title: USD/JPY faces headwinds from rising US Treasury yields...
+Source: Reuters
+Sentiment Score: -0.20
+Sentiment Label: Somewhat-Bearish
+---
+
+Item 7:
+Currency: AUDUSD
+Timestamp: 2025-10-05 03:45:00
+Title: Australian dollar strengthens on commodity price recovery...
+Source: Sydney Morning Herald
+Sentiment Score: 0.30
+Sentiment Label: Somewhat-Bullish
+---
+
+Item 8:
+Currency: AUDUSD
+Timestamp: 2025-10-05 02:30:00
+Title: RBA signals cautious approach to future rate adjustments...
+Source: Australian Financial Review
+Sentiment Score: -0.10
+Sentiment Label: Neutral
+---
+
+NOTE: This is a demonstration sample showing the expected format of collected news data. In a real deployment, this would be populated with actual news from Alpha Vantage API or other news sources.
